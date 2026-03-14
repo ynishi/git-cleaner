@@ -1,0 +1,18 @@
+[package]
+name = "git-cleaner"
+version = "0.1.0"
+edition = "2021"
+description = "Bulk cleanup of git worktrees and merged branches across multiple repositories"
+authors = ["Yutaka Nishimura <ytk.nishimura@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/ynishi/git-cleaner"
+homepage = "https://github.com/ynishi/git-cleaner"
+keywords = ["git", "worktree", "cleanup", "branch", "maintenance"]
+categories = ["command-line-utilities", "development-tools"]
+readme = "README.md"
+
+[dependencies]
+git2 = "0.20"
+clap = { version = "4", features = ["derive"] }
+thiserror = "2"
+colored = "3"
